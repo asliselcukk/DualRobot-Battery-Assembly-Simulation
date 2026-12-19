@@ -1,4 +1,4 @@
-# MECE574 - Dual Robot Assembly Simulation
+# Dual Robot Assembly Simulation
 
 ## Project Overview
 This project focuses on a dual-robot assembly simulation
